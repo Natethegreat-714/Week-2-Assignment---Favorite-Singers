@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Favorite Singers</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+
+</head>
+
+<body>
+    <!-- Heading and button to reveal the list once clicked -->
+    <div class="container text-center my-5">
+        <h1 class="display-4 fw-bold">My Favorite Singers</h1>
+        <p class="lead text-muted">A few voices worth spinning on vinyl.</p>
+        <button type="button" class="btn btn-primary" id="showListBtn">See the List</button>
+    </div>
+
+    <!-- this whole row starts hidden (d-none) until the button above gets clicked -->
+    <div class="container my-5">
+        <div class="row d-none" id="singerRow">
+
+            <!-- Column 1: images -->
+            <div class="col-sm-4">
+                <div id="albumCarousel" class="carousel slide" data-bs-ride="false">
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <img src="images/album1.jpg" class="d-block w-100" alt="Album cover 1" />
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="images/album2.jpg" class="d-block w-100" alt="Album cover 2" />
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="images/album3.jpg" class="d-block w-100" alt="Album cover 3" />
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="images/album4.jpg" class="d-block w-100" alt="Album cover 4" />
+                        </div>
+
+                    </div>
+
+                    <!-- left arrow -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#albumCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <!-- right arrow -->
+                    <button class="carousel-control-next" type="button" data-bs-target="#albumCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Column 2: table -->
+            <div class="col-sm-8">
+                <table class="table table-striped table-bordered">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Singer</th>
+                            <th>Best Album</th>
+                            <th>Best Song</th>
+                            <th>Release Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="singerTableBody">
+                        <!-- rows will be added here by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
